@@ -4,233 +4,574 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diljeet Sajnani | Full Stack Developer Student</title>
-
+    <title>Diljeet Sajnani | Future Data Scientist | Machine Learning | AI | Data Analytics</title>
 
     <meta name="description"
-        content="Diljeet Sajnani - Software Engineering student and aspiring Full Stack Developer. Experienced in HTML, CSS, JavaScript, React.js, Node.js, and databases. View my portfolio and projects.">
+        content="Diljeet Sajnani - Software Engineering student and aspiring Data Scientist. Skilled in Python, SQL, Machine Learning, AI, and Data Analytics. Transforming raw data into meaningful insights.">
     <meta name="keywords"
-        content="Diljeet Sajnani, Full Stack Developer, Web Developer, Software Engineer, React, Node.js, Portfolio">
+        content="Diljeet Sajnani, Data Scientist, Machine Learning, AI, Data Analytics, Python, SQL, Portfolio">
     <meta name="author" content="Diljeet Sajnani">
 
-    <meta property="og:title" content="Diljeet Sajnani | Full Stack Developer Student">
+    <meta property="og:title" content="Diljeet Sajnani | Future Data Scientist">
     <meta property="og:description"
-        content="Software Engineering student passionate about web development and building scalable applications.">
+        content="Software Engineering student passionate about Data Science, Machine Learning, and AI. Building intelligent solutions through data.">
     <meta property="og:type" content="website">
-
 
     <link rel="icon" type="image/png" href="images/favicon.png">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
 
-    <nav class="navbar">
-        <div class="logo">DILJEET<span>.</span></div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <span class="logo-bracket">&lt;</span>DS<span class="logo-dot">/</span><span
+                class="logo-bracket">&gt;</span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#certifications" class="nav-link">Certificates</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
-        <div class="hamburger">
+        <div class="hamburger" id="hamburger">
             <span></span>
             <span></span>
             <span></span>
         </div>
     </nav>
 
+    <!-- ===== HERO SECTION ===== -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h3 class="greeting">Hi, I am</h3>
-            <h1 class="name">Diljeet Sajnani</h1>
-            <h3 class="role">Aspiring <span class="typing-text"></span></h3>
-            <p class="description">
-                I am a Software Engineering student and a passionate Web Developer. I specialize in building clean
-                frontend interfaces and exploring backend systems.
-            </p>
-            <div class="cta-group">
-                <a href="#projects" class="btn primary-btn">See My Work</a>
-                <a href="Diljeet_Sajnani_CV.docx" class="btn outline-btn" download>Download CV</a>
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Available for Internships</span>
+                </div>
+                <h1 class="hero-heading">
+                    Hi, I'm <span class="gradient-text">Diljeet Sajnani</span>
+                </h1>
+                <h2 class="hero-role">
+                    <span class="role-prefix">I'm a </span>
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor-blink">|</span>
+                </h2>
+                <p class="hero-description">
+                    I am a Software Engineering student passionate about Data Science, Machine Learning, Artificial
+                    Intelligence, and Data Analytics. I enjoy transforming raw data into meaningful insights and
+                    building
+                    intelligent solutions using Python, SQL, Machine Learning, and data visualization tools. My goal is
+                    to solve real-world problems through data-driven decision making.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary" id="btn-view-projects">
+                        <i class="fas fa-chart-bar"></i> View Projects
+                    </a>
+                    <a href="Diljeet_Sajnani_CV.docx" class="btn btn-outline" download id="btn-download-resume">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-ghost" id="btn-contact-me">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Certifications</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Tools & Skills</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-ring">
+                    <div class="ring-glow"></div>
+                    <img src="images/profile.jpeg" alt="Diljeet Sajnani" class="profile-img" id="profile-img">
+                    <div class="orbit orbit-1">
+                        <div class="orbit-dot" title="Python"><i class="fab fa-python"></i></div>
+                    </div>
+                    <div class="orbit orbit-2">
+                        <div class="orbit-dot" title="Data"><i class="fas fa-database"></i></div>
+                    </div>
+                    <div class="orbit orbit-3">
+                        <div class="orbit-dot" title="AI"><i class="fas fa-brain"></i></div>
+                    </div>
+                </div>
             </div>
         </div>
-        <div class="hero-img-container">
-            <img src="images/profile.jpeg" alt="Diljeet Sajnani" class="hero-img">
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
         </div>
-
     </section>
-    <!--About me -->
+
+    <!-- ===== ABOUT SECTION ===== -->
     <section id="about" class="about">
-        <h2 class="title">About <span>Me</span></h2>
-        <div class="underline"></div>
-
-        <div class="about-content">
+        <div class="section-header">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">Getting to know me better</p>
+        </div>
+        <div class="about-grid">
             <div class="about-text">
-                <p>Hello! I'm Diljeet Sajnani, a Software Engineering student with a strong passion for full-stack web
-                    development and problem-solving. I specialize in creating clean, responsive user interfaces with
-                    HTML,
-                    CSS, and JavaScript, while also exploring backend technologies like Node.js and databases.</p>
-                <p style="margin-top: 15px;">I'm a fast learner who enjoys building practical projects that solve
-                    real-world
-                    problems. My goal is to continuously improve my skills and contribute to innovative web applications
-                    that make a difference.</p>
+                <h3 class="about-intro">Aspiring Data Scientist & ML Engineer</h3>
+                <p>
+                    I am a Software Engineering student with a strong interest in Data Science, Machine Learning,
+                    Artificial
+                    Intelligence, and Analytics. I am continuously improving my skills by working on real-world
+                    projects,
+                    participating in internships, and learning modern data technologies.
+                </p>
+                <p>
+                    My objective is to build predictive models, create interactive dashboards, and deliver valuable
+                    business insights using data.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div>
+                            <strong>BESW Student</strong>
+                            <span>Mehran University</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-bullseye"></i></div>
+                        <div>
+                            <strong>Career Goal</strong>
+                            <span>Data Scientist</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <strong>Location</strong>
+                            <span>Pakistan</span>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon"><i class="fas fa-language"></i></div>
+                        <div>
+                            <strong>Languages</strong>
+                            <span>English, Urdu, Sindhi</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-
-            <div class="about-img">
-                <img src="images/profile.jpeg" alt="Diljeet Sajnani">
+            <div class="about-image-wrapper">
+                <div class="about-image-frame">
+                    <img src="images/about_profile.jpg" alt="Diljeet Sajnani" class="about-img">
+                    <div class="image-decoration"></div>
+                </div>
+                <div class="about-floater floater-1">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analytics</span>
+                </div>
+                <div class="about-floater floater-2">
+                    <i class="fas fa-robot"></i>
+                    <span>ML / AI</span>
+                </div>
+                <div class="about-floater floater-3">
+                    <i class="fab fa-python"></i>
+                    <span>Python</span>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- ===== SKILLS SECTION ===== -->
     <section id="skills" class="skills">
-        <h2 class="title">Technical <span>Skills</span></h2>
-        <div class="underline"></div>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <i class="fab fa-html5" style="color: #E34F26;"></i>
-                <h3>HTML5</h3>
-                <p>Web Structure</p>
+        <div class="section-header">
+            <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">My toolkit for data science and machine learning</p>
+        </div>
+        <div class="skills-categories">
+            <!-- Programming -->
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-code"></i></div>
+                    <h3>Programming</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fab fa-python"></i> Python</span>
+                    <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+                    <span class="skill-tag"><i class="fab fa-java"></i> Java</span>
+                </div>
             </div>
-            <div class="skill-card">
-                <i class="fab fa-css3-alt" style="color: #1572B6;"></i>
-                <h3>CSS3</h3>
-                <p>Responsive Design</p>
+            <!-- Data Analysis -->
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Data Analysis</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag">🐼 Pandas</span>
+                    <span class="skill-tag">🔢 NumPy</span>
+                    <span class="skill-tag">📊 Matplotlib</span>
+                    <span class="skill-tag">🎨 Seaborn</span>
+                </div>
             </div>
-            <div class="skill-card">
-                <i class="fab fa-js" style="color: #F7DF1E;"></i>
-                <h3>JavaScript</h3>
-                <p>Logic & DOM</p>
+            <!-- Machine Learning -->
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Machine Learning</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag">⚡ Scikit-Learn</span>
+                    <span class="skill-tag">🧠 TensorFlow <small>(Learning)</small></span>
+                    <span class="skill-tag">🚀 XGBoost</span>
+                    <span class="skill-tag">💡 LightGBM</span>
+                </div>
             </div>
-            <div class="skill-card">
-                <i class="fab fa-react" style="color: #61DBFB;"></i>
-                <h3>React.js</h3>
-                <p>Frontend UI</p>
+            <!-- Databases -->
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-server"></i></div>
+                    <h3>Databases</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fas fa-database"></i> MySQL</span>
+                    <span class="skill-tag"><i class="fas fa-database"></i> SQLite</span>
+                </div>
             </div>
-            <div class="skill-card">
-                <i class="fab fa-node-js" style="color: #68a063;"></i>
-                <h3>Node.js</h3>
-                <p>Backend Logic</p>
+            <!-- Visualization -->
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Visualization</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag">📈 Power BI</span>
+                    <span class="skill-tag">📑 Excel</span>
+                    <span class="skill-tag">🌐 Streamlit</span>
+                </div>
             </div>
-            <div class="skill-card">
-                <i class="fas fa-database" style="color: #47A248;"></i>
-                <h3>Databases</h3>
-                <p>MongoDB & SQL</p>
+            <!-- Tools -->
+            <div class="skill-category" data-aos="fade-up">
+                <div class="category-header">
+                    <div class="category-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Tools</h3>
+                </div>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+                    <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+                    <span class="skill-tag"><i class="fas fa-laptop-code"></i> VS Code</span>
+                    <span class="skill-tag">📓 Jupyter Notebook</span>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="education" class="education">
-        <h2 class="title">Education & <span>Achievements</span></h2>
-        <div class="underline"></div>
-        <div class="timeline">
-            <div class="timeline-item">
-                <h3>Bachelor of Software Engineering</h3>
-                <div class="year">2022 - Present</div>
-                <p>Currently pursuing Software Engineering degree with focus on full-stack development, data structures,
-                    and software design principles. Maintaining strong academic performance while building practical
-                    projects.</p>
-            </div>
-            <div class="timeline-item">
-                <h3>Web Development Certification</h3>
-                <div class="year">2024</div>
-                <p>Completed comprehensive web development training covering HTML5, CSS3, JavaScript ES6+, React.js, and
-                    modern web frameworks. Built multiple hands-on project during the certification.</p>
-            </div>
-            <div class="timeline-item">
-                <h3>Key Achievements</h3>
-                <div class="year">Ongoing</div>
-                <p>• Developed multiple full-stack web applications<br>• Strong problem-solving skills with focus on
-                    clean code<br>• Active learner constantly expanding technical knowledge</p>
-            </div>
-        </div>
-    </section>
-
+    <!-- ===== PROJECTS SECTION ===== -->
     <section id="projects" class="projects">
-        <h2 class="title">My <span>Projects</span></h2>
-        <div class="underline"></div>
-        <div class="project-grid">
-            <div class="project-card">
-                <div class="project-info">
-                    <h3>StudyFlow AI</h3>
-                    <p>An intelligent study management platform that helps students organize their learning materials,
-                        track progress, and enhance productivity with AI-powered features.</p>
+        <div class="section-header">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">Data-driven projects showcasing my skills</p>
+        </div>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card has-image" id="project-iris">
+                <div class="project-card-image-wrapper">
+                    <img src="images/iris-project.png" alt="Iris Flower Classification" class="project-card-image">
+                    <div class="project-number-badge">01</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Iris Flower Classification</h3>
+                    <p class="project-desc">
+                        Built a machine learning classification model to identify Iris flower
+                        species using the famous Iris dataset. The project includes data
+                        preprocessing, model training, evaluation, and prediction with
+                        Scikit-learn.
+                    </p>
                     <div class="tech-stack">
-                        <span>React</span> <span>Node.js</span> <span>MongoDB</span> <span>AI/ML</span>
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Scikit-learn</span>
+                        <span>Matplotlib</span>
                     </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Diljeet-2" class="p-link" target="_blank"><i
-                                class="fab fa-github"></i> Source Code</a>
-                    </div>
+                    <a href="https://github.com/Diljeet-2/OIBSIP/tree/main/DataScience-L1-IrisFlowerClassification"
+                        target="_blank" class="project-btn">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
                 </div>
             </div>
-
-            <div class="project-card">
-                <div class="project-info">
-                    <h3>E-Commerce Platform</h3>
-                    <p>A modern online shopping platform with user authentication, product catalog, shopping cart, and
-                        secure payment integration.</p>
+            <!-- Project 2 -->
+            <div class="project-card has-image" id="project-car-price">
+                <div class="project-card-image-wrapper">
+                    <img src="images/car-price-prediction.png" alt="Car Price Prediction" class="project-card-image">
+                    <div class="project-number-badge">02</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Car Price Prediction</h3>
+                    <p class="project-desc">
+                        Built a machine learning regression model to predict car prices using Python, Pandas, NumPy, and
+                        Scikit-learn. The project includes data preprocessing, exploratory data analysis, model
+                        training, and performance evaluation.
+                    </p>
                     <div class="tech-stack">
-                        <span>React</span> <span>Express</span> <span>SQL</span> <span>Stripe</span>
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Scikit-learn</span>
+                        <span>Matplotlib</span>
                     </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Diljeet-2" class="p-link" target="_blank"><i
-                                class="fab fa-github"></i> Source Code</a>
-                    </div>
+                    <a href="https://github.com/Diljeet-2/OIBSIP/tree/main/DataScience-L1-CarPricePrediction"
+                        target="_blank" class="project-btn">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
                 </div>
             </div>
-
-            <div class="project-card">
-                <div class="project-info">
-                    <h3>Personal Portfolio</h3>
-                    <p>My digital space built from scratch using HTML, CSS, and JavaScript with modern design principles
-                        and smooth animations.</p>
+            <!-- Project 3 -->
+            <div class="project-card has-image" id="project-unemployment">
+                <div class="project-card-image-wrapper">
+                    <img src="images/unemployment-analysis.png" alt="Unemployment Analysis" class="project-card-image">
+                    <div class="project-number-badge">03</div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Unemployment Analysis</h3>
+                    <p class="project-desc">
+                        Conducted an exploratory data analysis (EDA) on unemployment data to identify
+                        trends, patterns, and the impact of unemployment across different regions and
+                        time periods. Created insightful visualizations and extracted meaningful
+                        insights using Python data analysis libraries.
+                    </p>
                     <div class="tech-stack">
-                        <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
                     </div>
-                    <div class="project-links">
-                        <a href="https://github.com/Diljeet-2" class="p-link" target="_blank"><i
-                                class="fab fa-github"></i> Source Code</a>
+                    <a href="https://github.com/Diljeet-2/OIBSIP/tree/main/DataScience-L1-UnemploymentAnalysis"
+                        target="_blank" class="project-btn">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section id="experience" class="experience">
+        <div class="section-header">
+            <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">My professional journey in data</p>
+        </div>
+        <div class="experience-container">
+            <div class="experience-card" id="exp-analytics-intern">
+                <div class="exp-timeline-dot"></div>
+                <div class="exp-content">
+                    <div class="exp-header">
+                        <div>
+                            <h3>Data Analytics Intern</h3>
+                            <p class="exp-company"><i class="fas fa-building"></i> Internship</p>
+                        </div>
+                        <span class="exp-badge">Recent</span>
+                    </div>
+                    <ul class="exp-responsibilities">
+                        <li><i class="fas fa-check-circle"></i> Data Cleaning & Preprocessing</li>
+                        <li><i class="fas fa-check-circle"></i> Exploratory Data Analysis (EDA)</li>
+                        <li><i class="fas fa-check-circle"></i> Dashboard Development</li>
+                        <li><i class="fas fa-check-circle"></i> Predictive Modeling</li>
+                    </ul>
+                    <div class="exp-tools">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Power BI</span>
+                        <span>SQL</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section id="education" class="education">
+        <div class="section-header">
+            <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">Academic background and learning journey</p>
+        </div>
+        <div class="education-container">
+            <div class="edu-card" id="edu-bscs">
+                <div class="edu-icon-wrapper">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="edu-content">
+                    <h3>Bachelor of Software Engineering</h3>
+                    <p class="edu-institution"><i class="fas fa-university"></i> Mehran University of Engineering &
+                        Technology</p>
+                    <p class="edu-year"><i class="fas fa-calendar-alt"></i> 2022 – Present</p>
+                    <p class="edu-description">Pursuing BESW with a focus on Data Science, Machine Learning, and
+                        Artificial Intelligence. Building strong foundations in algorithms, databases, and statistical
+                        computing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- ===== CERTIFICATIONS SECTION ===== -->
+    <section id="certifications" class="certifications">
+        <div class="section-header">
+            <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">Validated skills through industry certifications</p>
+        </div>
+        <div class="cert-grid">
+            <div class="cert-card" id="cert-google-ai">
+                <div class="cert-icon"><i class="fab fa-google"></i></div>
+                <h4>Google AI Essentials</h4>
+                <img src="images/google-ai (1).png" alt="Google AI Essentials" class="cert-img" />
+                <p class="cert-issuer">Coursera — Google</p>
+                <p class="cert-date">Dec 2025</p>
+                <a href="https://coursera.org/verify/specialization/E8PRZ61X2C35" target="_blank" class="cert-verify">
+                    <i class="fas fa-external-link-alt"></i> Verify
+                </a>
+            </div>
+            <div class="cert-card" id="cert-hp-ds">
+                <div class="cert-icon"><i class="fas fa-chart-pie"></i></div>
+                <h4>Data Science & Analytics</h4>
+                <img src="images/hp-life.jpg.png" alt="Data Science & Analytics" class="cert-img" />
+                <p class="cert-issuer">HP LIFE — HP Foundation</p>
+                <p class="cert-date">Oct 2024</p>
+            </div>
+            <div class="cert-card" id="cert-teyzix">
+                <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
+                <h4>Data Analytics Internship</h4>
+                <img src="images/teyzix.jpg.png" alt="Data Analytics Internship" class="cert-img" />
+                <p class="cert-issuer">Teyzix Core Pvt. Ltd.</p>
+                <p class="cert-date">May 2026</p>
+            </div>
+            <div class="cert-card" id="cert-genai">
+                <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                <h4>Generative AI Mastermind</h4>
+                <img src="images/outskill.jpg.png" alt="Generative AI Mastermind" class="cert-img" />
+                <p class="cert-issuer">Outskill</p>
+                <p class="cert-date">2025</p>
+            </div>
+            <div class="cert-card" id="cert-microsoft">
+                <div class="cert-icon"><i class="fab fa-microsoft"></i></div>
+                <h4>GitHub Student Developer Pack</h4>
+                <img src="images/microsoft.jpg.png" alt="GitHub Student Developer Pack" class="cert-img" />
+                <p class="cert-issuer">Microsoft Learn Student Ambassador</p>
+                <p class="cert-date">2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
     <section id="contact" class="contact">
-        <h2 class="title">Contact <span>Me</span></h2>
-        <div class="underline"></div>
-        <form id="contact-form">
-            <div class="form-row" style="display: flex; gap: 15px; margin-bottom: 15px;">
-                <input type="text" placeholder="Name" required style="flex: 1;">
-                <input type="email" placeholder="Email" required style="flex: 1;">
+        <div class="section-header">
+            <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">Let's connect and collaborate</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info-cards">
+                <a href="mailto:diljeetsajnani15@gmail.com" class="contact-card" id="contact-email">
+                    <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>diljeetsajnani15@gmail.com</p>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com/in/diljeet-sajnani" target="_blank" class="contact-card"
+                    id="contact-linkedin">
+                    <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <p>diljeet-sajnani</p>
+                    </div>
+                </a>
+                <a href="https://github.com/Diljeet-2" target="_blank" class="contact-card" id="contact-github">
+                    <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+                    <div>
+                        <h4>GitHub</h4>
+                        <p>Diljeet-2</p>
+                    </div>
+                </a>
+                <div class="contact-card" id="contact-location">
+                    <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Pakistan</p>
+                    </div>
+                </div>
             </div>
-            <textarea placeholder="Your Message" rows="5" required style="width: 100%; margin-bottom: 15px;"></textarea>
-            <button type="submit" class="btn primary-btn">Send Message</button>
-        </form>
-        <div class="social-icons">
-            <a href="https://github.com/Diljeet-2" target="_blank" title="GitHub">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/diljeet-sajnani" target="_blank" title="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="mailto:diljeetsajnani15@gmail.com" title="Email Me">
-                <i class="fas fa-envelope"></i>
-            </a>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="form-name" placeholder="Your Name" required>
+                    <label for="form-name">Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="form-email" placeholder="Your Email" required>
+                    <label for="form-email">Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="form-message" placeholder="Your Message" rows="5" required></textarea>
+                    <label for="form-message">Message</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit" id="btn-send-message">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
         </div>
     </section>
 
-    <footer class="footer"
-        style="text-align: center; padding: 40px; background: #020617; border-top: 1px solid rgba(255,255,255,0.05); color: #94a3b8;">
-        <p>&copy; 2026 Diljeet Sajnani. All rights reserved.</p>
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-bracket">&lt;</span>DS<span class="logo-dot">/</span><span
+                    class="logo-bracket">&gt;</span>
+            </div>
+            <p class="footer-text">Transforming data into insights, one model at a time.</p>
+            <div class="footer-social">
+                <a href="https://github.com/Diljeet-2" target="_blank" title="GitHub" id="footer-github">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/diljeet-sajnani" target="_blank" title="LinkedIn"
+                    id="footer-linkedin">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:diljeetsajnani15@gmail.com" title="Email" id="footer-email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">&copy; 2026 Diljeet Sajnani. All rights reserved.</p>
+        </div>
     </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
     <script src="script.js"></script>
 </body>
