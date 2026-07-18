@@ -290,7 +290,7 @@ section {
 }
 
 .hamburger.active span:nth-child(1) {
-    transform: rotate(45deg) translate(5px, 5px);
+    transform: translateY(7.5px) rotate(45deg);
 }
 
 .hamburger.active span:nth-child(2) {
@@ -299,7 +299,7 @@ section {
 }
 
 .hamburger.active span:nth-child(3) {
-    transform: rotate(-45deg) translate(5px, -5px);
+    transform: translateY(-7.5px) rotate(-45deg);
 }
 
 /* ===== HERO SECTION ===== */
@@ -1474,6 +1474,7 @@ section {
 .contact-card p {
     font-size: 0.85rem;
     color: var(--text-muted);
+    word-break: break-word;
 }
 
 /* Contact Form */
@@ -1770,11 +1771,20 @@ section {
     .hero-cta {
         flex-direction: column;
         align-items: center;
+        width: 100%;
+    }
+
+    .hero-cta .btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
     }
 
     .hero-stats {
         flex-direction: row;
         gap: 24px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .stat-number {
@@ -1838,7 +1848,24 @@ section {
     }
 
     .cert-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+}
+
+/* Medium Mobile & Small Tablets */
+@media (max-width: 600px) {
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .exp-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .exp-badge {
+        align-self: flex-start;
     }
 }
 
@@ -1849,19 +1876,15 @@ section {
     }
 
     section {
-        padding: 60px 4%;
+        padding: 50px 5%;
     }
 
     .hero-heading {
-        font-size: 2rem;
+        font-size: 1.8rem;
     }
 
     .hero-stats {
         gap: 16px;
-    }
-
-    .cert-grid {
-        grid-template-columns: 1fr;
     }
 
     .highlight-item {
@@ -1871,5 +1894,18 @@ section {
     .btn {
         padding: 11px 22px;
         font-size: 0.88rem;
+    }
+
+    .project-card.has-image .project-content {
+        padding: 20px 20px 24px;
+    }
+
+    .skill-category {
+        padding: 20px;
+    }
+
+    .about-image-frame {
+        width: 180px;
+        height: 220px;
     }
 }

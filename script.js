@@ -43,7 +43,8 @@ const navLinks = document.getElementById("nav-links");
 const navLinkElements = document.querySelectorAll(".nav-link");
 
 if (hamburger && navLinks) {
-    hamburger.addEventListener("click", () => {
+    hamburger.addEventListener("click", (e) => {
+        e.stopPropagation();
         hamburger.classList.toggle("active");
         navLinks.classList.toggle("active");
     });
@@ -53,6 +54,14 @@ if (hamburger && navLinks) {
             hamburger.classList.remove("active");
             navLinks.classList.remove("active");
         });
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener("click", (e) => {
+        if (navLinks.classList.contains("active") && !navLinks.contains(e.target) && e.target !== hamburger) {
+            hamburger.classList.remove("active");
+            navLinks.classList.remove("active");
+        }
     });
 }
 
